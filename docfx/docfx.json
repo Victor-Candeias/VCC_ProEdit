@@ -1,0 +1,109 @@
+{
+  "metadata": [
+    {
+      "src": [
+        {
+          "files": [
+            "src/ProEdit.Collaboration.Editor/ProEdit.Collaboration.Editor.csproj",
+            "src/ProEdit.Collaboration.Protocol/ProEdit.Collaboration.Protocol.csproj",
+            "src/ProEdit.Collaboration.Server/ProEdit.Collaboration.Server.csproj",
+            "src/ProEdit.Collaboration.Transports/ProEdit.Collaboration.Transports.csproj",
+            "src/ProEdit.Collaboration.UI/ProEdit.Collaboration.UI.csproj",
+            "src/ProEdit.Collaboration/ProEdit.Collaboration.csproj",
+            "src/ProEdit.Controls.Skia.Avalonia/ProEdit.Controls.Skia.Avalonia.csproj",
+            "src/ProEdit.Controls.Skia.Maui/ProEdit.Controls.Skia.Maui.csproj",
+            "src/ProEdit.Controls.Skia.Uno/ProEdit.Controls.Skia.Uno.csproj",
+            "src/ProEdit.Controls.Skia/ProEdit.Controls.Skia.csproj",
+            "src/ProEdit.Documents/ProEdit.Documents.csproj",
+            "src/ProEdit.Editing/ProEdit.Editing.csproj",
+            "src/ProEdit.FlowDocument.Avalonia/ProEdit.FlowDocument.Avalonia.csproj",
+            "src/ProEdit.FlowDocument.Documents/ProEdit.FlowDocument.Documents.csproj",
+            "src/ProEdit.FlowDocument.IO/ProEdit.FlowDocument.IO.csproj",
+            "src/ProEdit.FlowDocument/ProEdit.FlowDocument.csproj",
+            "src/ProEdit.Html/ProEdit.Html.csproj",
+            "src/ProEdit.Layout/ProEdit.Layout.csproj",
+            "src/ProEdit.Macros/ProEdit.Macros.csproj",
+            "src/ProEdit.Markdown/ProEdit.Markdown.csproj",
+            "src/ProEdit.OpenXml/ProEdit.OpenXml.csproj",
+            "src/ProEdit.Pdf.Documents/ProEdit.Pdf.Documents.csproj",
+            "src/ProEdit.Pdf.PdfPig/ProEdit.Pdf.PdfPig.csproj",
+            "src/ProEdit.Pdf.PdfSharp/ProEdit.Pdf.PdfSharp.csproj",
+            "src/ProEdit.Pdf/ProEdit.Pdf.csproj",
+            "src/ProEdit.Primitives/ProEdit.Primitives.csproj",
+            "src/ProEdit.Printing.Avalonia/ProEdit.Printing.Avalonia.csproj",
+            "src/ProEdit.Printing.Documents/ProEdit.Printing.Documents.csproj",
+            "src/ProEdit.Printing.Skia/ProEdit.Printing.Skia.csproj",
+            "src/ProEdit.Printing.System/ProEdit.Printing.System.csproj",
+            "src/ProEdit.Printing/ProEdit.Printing.csproj",
+            "src/ProEdit.Proofing.GrammarApi.Plugin/ProEdit.Proofing.GrammarApi.Plugin.csproj",
+            "src/ProEdit.Rendering.Skia/ProEdit.Rendering.Skia.csproj",
+            "src/ProEdit.Rendering/ProEdit.Rendering.csproj",
+            "src/ProEdit.RichText.Avalonia.Collaboration/ProEdit.RichText.Avalonia.Collaboration.csproj",
+            "src/ProEdit.RichText.Avalonia/ProEdit.RichText.Avalonia.csproj",
+            "src/ProEdit.Ribbon.Avalonia/ProEdit.Ribbon.Avalonia.csproj",
+            "src/ProEdit.Ribbon/ProEdit.Ribbon.csproj",
+            "src/ProEdit.Vba.Runtime/ProEdit.Vba.Runtime.csproj",
+            "src/ProEdit.Vba/ProEdit.Vba.csproj",
+            "src/ProEdit.Word.App/ProEdit.Word.App.csproj",
+            "src/ProEdit.Word.Avalonia/ProEdit.Word.Avalonia.csproj",
+            "src/ProEdit.Word.Editor/ProEdit.Word.Editor.csproj"
+          ],
+          "src": ".."
+        }
+      ],
+      "dest": "api",
+      "disableGitFeatures": false,
+      "disableDefaultFilter": false
+    }
+  ],
+  "build": {
+    "content": [
+      {
+        "files": [
+          "api/**.yml",
+          "api/index.md"
+        ]
+      },
+      {
+        "files": [
+          "articles/**.md",
+          "articles/**/toc.yml",
+          "toc.yml",
+          "*.md"
+        ]
+      }
+    ],
+    "resource": [
+      {
+        "files": [
+          "images/**"
+        ]
+      }
+    ],
+    "overwrite": [
+      {
+        "files": [
+          "apidoc/**.md",
+          "apidoc/**.overwrite"
+        ]
+      }
+    ],
+    "dest": "../_site",
+    "globalMetadata": {
+      "_appTitle": "ProEdit",
+      "_appLogoPath": "images/logo.svg"
+    },
+    "globalMetadataFiles": [],
+    "fileMetadataFiles": [],
+    "template": [
+      "default",
+      "modern"
+    ],
+    "postProcessors": [],
+    "markdownEngineName": "markdig",
+    "noLangKeyword": false,
+    "keepFileLink": false,
+    "cleanupCacheHistory": false,
+    "disableGitFeatures": false
+  }
+}
